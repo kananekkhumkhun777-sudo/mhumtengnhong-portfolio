@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="รวมเว็บไซต์ประวัติส่วนตัวและ Portfolio ของนักศึกษา 3 คน">
+  <title>Student Portfolio | Members</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-home" data-page="members" data-protected="true" data-title-key="members_title">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="members.html" aria-label="กลับหน้าหลัก">
+      <span class="brand-mark">P</span>
+      <span><strong>PORTFOLIO</strong><small>STUDENT COLLECTION</small></span>
+    </a>
+    <nav class="top-nav" aria-label="เมนูหลัก">
+      <a class="active" href="members.html" data-i18n="nav_home">หน้าแรก</a>
+      <a href="#members" data-i18n="nav_members">สมาชิก</a>
+      <span class="nav-user" id="navUser"></span>
+      <span class="language-switch" aria-label="Select language"><button type="button" data-set-lang="th">TH</button><button type="button" data-set-lang="en">EN</button></span>
+      <a href="index.html" class="logout-link" data-logout data-i18n="logout">ออกจากระบบ</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="home-hero">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="home_eyebrow">PERSONAL PROFILE • 2026</span></p>
+      <h1 data-i18n-html="home_title">สามคน<br><span>หม่ำเท่งโหน่ง</span></h1>
+      <p class="home-intro" data-i18n="home_intro">เลือกชื่อสมาชิกเพื่อเข้าสู่หน้า Portfolio ของแต่ละคน แต่ละหน้ามีธีมเฉพาะตัว พร้อมส่วนเกี่ยวกับฉัน ทักษะ และประวัติการศึกษา</p>
+      <a class="scroll-cue" href="#members"><span class="scroll-icon">↓</span><span data-i18n="choose_below">เลือกโปรไฟล์ด้านล่าง</span></a>
+    </section>
+
+    <section id="members" class="members-section" aria-labelledby="members-title">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="meet_members">MEET THE MEMBERS</p><h2 id="members-title" data-i18n="choose_portfolio">เลือก Portfolio</h2></div>
+        <span class="member-count">03 MEMBERS</span>
+      </div>
+      <div class="member-grid">
+        <article class="member-card card-space">
+          <a class="member-link" href="kananek.html" aria-label="เปิด Portfolio ของ กัณฑ์เอนก คุ้มคูณ">
+            <div class="member-art"><img class="member-cover" src="images/kananek_cover.jpg" alt="ภาพหน้าปกธีมอวกาศของกัณฑ์เอนก"><span class="art-label">01 / COSMOS</span></div>
+            <div class="member-info">
+              <div class="member-overline"><span data-i18n="click_to_view">CLICK TO VIEW</span> <span>↗</span></div>
+              <h3>กัณฑ์เอนก คุ้มคูณ</h3>
+              <p><span data-i18n="space_desc">คลิกเพื่อดู Portfolio · SPACE THEME</span></p>
+              <div class="member-meta"><span><span data-i18n="student_no">เลขที่</span> 1 · <span data-i18n="student_id">รหัส</span> 69319090043</span><span class="arrow-circle">↗</span></div>
+            </div>
+          </a>
+        </article>
+
+        <article class="member-card card-hell">
+          <a class="member-link" href="thitipol.html" aria-label="เปิด Portfolio ของ ฐิติพล วิริยะพัฒนศิริ">
+            <div class="member-art"><img class="member-cover" src="images/thitipol_cover.jpg" alt="ภาพหน้าปกธีมนรกของฐิติพล"><span class="art-label">02 / INFERNO</span></div>
+            <div class="member-info">
+              <div class="member-overline"><span data-i18n="click_to_view">CLICK TO VIEW</span> <span>↗</span></div>
+              <h3>ฐิติพล วิริยะพัฒนศิริ</h3>
+              <p><span data-i18n="hell_desc">คลิกเพื่อดู Portfolio · INFERNO THEME</span></p>
+              <div class="member-meta"><span><span data-i18n="student_no">เลขที่</span> 7 · 69319090049</span><span class="arrow-circle">↗</span></div>
+            </div>
+          </a>
+        </article>
+
+        <article class="member-card card-sweet">
+          <a class="member-link" href="punnasa.html" aria-label="เปิด Portfolio ของ ปุณณสา มาศิริ">
+            <div class="member-art"><img class="member-cover" src="images/punnasa_cover.jpg" alt="ภาพหน้าปกธีมหวานละมุนของปุณณสา"><span class="art-label">03 / BLOOM</span></div>
+            <div class="member-info">
+              <div class="member-overline"><span data-i18n="click_to_view">CLICK TO VIEW</span> <span>↗</span></div>
+              <h3>ปุณณสา มาศิริ</h3>
+              <p><span data-i18n="sweet_desc">คลิกเพื่อดู Portfolio · SOFT PASTEL</span></p>
+              <div class="member-meta"><span><span data-i18n="student_no">เลขที่</span> 10 · 69319090054</span><span class="arrow-circle">↗</span></div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer home-footer">
+    <span><span data-i18n="footer_collection">STUDENT PORTFOLIO COLLECTION</span></span><span>© 2026 · Made for learning</span>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>

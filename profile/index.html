@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="เข้าสู่ระบบและสมัครสมาชิก Student Portfolio">
+  <title>เข้าสู่ระบบ | Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-home auth-page" data-page="auth" data-title-key="auth_title">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header auth-header">
+    <a class="brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark">P</span><span><strong>PORTFOLIO</strong><small>STUDENT COLLECTION</small></span></a>
+    <div class="language-switch" aria-label="Select language"><button type="button" data-set-lang="th">TH</button><button type="button" data-set-lang="en">EN</button></div>
+  </header>
+  <main class="auth-shell">
+    <section class="auth-intro">
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="auth_eyebrow">PERSONAL PROFILE • 2026</span></p>
+      <h1 data-i18n-html="auth_headline">พื้นที่แสดงตัวตน<br><span>เริ่มต้นที่นี่</span></h1>
+      <p data-i18n="auth_intro">เข้าสู่ระบบเพื่อเลือกชม Portfolio ของสมาชิกทั้ง 3 คน แต่ละคนมีเรื่องราว ทักษะ และเส้นทางการศึกษาในสไตล์ที่แตกต่างกัน</p>
+      <div class="auth-feature-list">
+        <div><span>✦</span><b data-i18n="feature_profiles">3 PERSONAL PORTFOLIOS</b></div>
+        <div><span>◈</span><b data-i18n="feature_themes">3 UNIQUE THEMES</b></div>
+        <div><span>◎</span><b data-i18n="feature_language">THAI / ENGLISH</b></div>
+      </div>
+    </section>
+
+    <section class="auth-card" aria-label="Login and registration">
+      <div class="auth-tabs" role="tablist" aria-label="Authentication options">
+        <button type="button" class="auth-tab active" id="loginTab" role="tab" aria-selected="true" aria-controls="loginPanel" data-i18n="login_tab">เข้าสู่ระบบ</button>
+        <button type="button" class="auth-tab" id="registerTab" role="tab" aria-selected="false" aria-controls="registerPanel" data-i18n="register_tab">สมัครสมาชิก</button>
+      </div>
+      <div id="authMessage" class="auth-message" role="status" aria-live="polite" hidden></div>
+
+      <form id="loginPanel" class="auth-form" autocomplete="on">
+        <p class="auth-kicker" data-i18n="welcome_back">WELCOME BACK</p>
+        <h2 data-i18n="login_heading">เข้าสู่ระบบ</h2>
+        <label for="loginUsername" data-i18n="username_label">Username</label>
+        <input id="loginUsername" name="username" type="text" required minlength="3" autocomplete="username" placeholder="กรอก Username" data-i18n-placeholder="username_placeholder">
+        <label for="loginPassword" data-i18n="password_label">Password</label>
+        <input id="loginPassword" name="password" type="password" required autocomplete="current-password" placeholder="กรอก Password" data-i18n-placeholder="password_placeholder">
+        <button class="auth-submit" type="submit" data-i18n="login_button">เข้าสู่ระบบ <span>↗</span></button>
+        <p class="auth-switch-note"><span data-i18n="no_account">ยังไม่มีบัญชี?</span> <button type="button" class="text-button" data-open-register data-i18n="register_now">สมัครสมาชิก</button></p>
+      </form>
+
+      <form id="registerPanel" class="auth-form" autocomplete="on" hidden>
+        <p class="auth-kicker" data-i18n="join_us">JOIN THE COLLECTION</p>
+        <h2 data-i18n="register_heading">สร้างบัญชีใหม่</h2>
+        <div class="form-grid">
+          <div class="field-full"><label for="registerUsername" data-i18n="username_label">Username</label><input id="registerUsername" name="username" type="text" required minlength="3" maxlength="30" pattern="[A-Za-z0-9._-]+" autocomplete="username" placeholder="อย่างน้อย 3 ตัวอักษร" data-i18n-placeholder="register_username_placeholder"></div>
+          <div class="field-full"><label for="registerPassword" data-i18n="password_label">Password</label><input id="registerPassword" name="password" type="password" required minlength="6" autocomplete="new-password" placeholder="อย่างน้อย 6 ตัวอักษร" data-i18n-placeholder="register_password_placeholder"></div>
+          <div class="field-full"><label for="fullName" data-i18n="fullname_label">ชื่อ - สกุล</label><input id="fullName" name="fullName" type="text" required maxlength="100" autocomplete="name" placeholder="กรอกชื่อและนามสกุล" data-i18n-placeholder="fullname_placeholder"></div>
+          <div><label for="age" data-i18n="age_label">อายุ</label><input id="age" name="age" type="number" required min="1" max="120" inputmode="numeric" placeholder="อายุ" data-i18n-placeholder="age_placeholder"></div>
+          <div><label for="phone" data-i18n="phone_label">เบอร์โทร</label><input id="phone" name="phone" type="tel" required minlength="9" maxlength="15" pattern="[0-9+() -]{9,15}" autocomplete="tel" placeholder="เบอร์โทรศัพท์" data-i18n-placeholder="phone_placeholder"></div>
+          <div class="field-full"><label for="email" data-i18n="email_label">อีเมล</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com" data-i18n-placeholder="email_placeholder"></div>
+        </div>
+        <div class="register-actions">
+          <button class="auth-submit" type="submit" data-i18n="confirm_register">ยืนยันการสมัคร <span>↗</span></button>
+          <button class="auth-cancel" type="button" id="cancelRegister" data-i18n="cancel">ยกเลิก</button>
+        </div>
+      </form>
+      <p class="auth-footnote" data-i18n="storage_note">บัญชีตัวอย่างจะถูกเก็บไว้ในเบราว์เซอร์ของเครื่องนี้เท่านั้น</p>
+    </section>
+  </main>
+  <footer class="site-footer auth-footer"><span data-i18n="footer_collection">STUDENT PORTFOLIO COLLECTION</span><span>© 2026 · Made for learning</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
